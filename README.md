@@ -1,6 +1,10 @@
 # Joan of Arc: Architecture of a Miracle
 
-*A NotebookLM Knowledge Base Project*
+![NotebookLM](https://img.shields.io/badge/NotebookLM-Google-blue) ![Gemini](https://img.shields.io/badge/Google-Gemini-orange) ![AI](https://img.shields.io/badge/AI-Generative-green)
+
+*A NotebookLM Knowledge Base Project focused on Joan of Arc*
+
+Projeto desenvolvido como desafio prático de estudo e gestão do conhecimento utilizando o Google NotebookLM.
 
 ## 📖 Sobre o Projeto
 
@@ -9,6 +13,14 @@ Este projeto demonstra como utilizar o Google NotebookLM para criar um sistema d
 Foram reunidos vídeos, artigos, documentos históricos e pesquisas acadêmicas para construir uma base de conhecimento capaz de gerar resumos, mapas mentais, flashcards, relatórios e apresentações automaticamente.
 
 O objetivo é demonstrar como a IA pode transformar grandes volumes de informação em conhecimento estruturado.
+
+## 🎯 Objetivos
+
+- Centralizar informações sobre Joana d'Arc
+- Organizar fontes confiáveis em um único ambiente
+- Gerar materiais de estudo automaticamente
+- Explorar recursos avançados do NotebookLM
+- Demonstrar um exemplo prático de "Second Brain"
 
 ## 📊 Estatísticas do Projeto
 
@@ -20,6 +32,94 @@ O objetivo é demonstrar como a IA pode transformar grandes volumes de informaç
   - Flashcards
   - Relatórios
   - Apresentações
+
+## 📚 Curadoria de Fontes
+
+Para construir a base de conhecimento sobre Joana d'Arc, foram selecionadas fontes de diferentes formatos, incluindo vídeos, conteúdos enciclopédicos e materiais históricos. A combinação de múltiplas perspectivas permitiu enriquecer as respostas geradas pelo NotebookLM e aumentar a confiabilidade das informações.
+
+### 🎥 Fontes em Vídeo
+
+1. [Joana d'Arc - Fonte 1](https://www.youtube.com/watch?v=kFVJ1opJLGk)
+2. [Joana d'Arc - Fonte 2](https://www.youtube.com/watch?v=sSR986k36Ck)
+3. [Joana d'Arc - Fonte 3](https://www.youtube.com/watch?v=p1VaTrh7IIs)
+4. [Joana d'Arc - Fonte 4](https://www.youtube.com/watch?v=5VARARx7gMs)
+
+### 📄 Fontes em Texto
+
+1. [Wikipédia – Joana d'Arc](https://pt.wikipedia.org/wiki/Joana_d%27Arc)
+
+2. [Vatican News – Santa Joana d'Arc](https://www.vaticannews.va/pt/santo-do-dia/05/30/s--joana-d-arc--virgem.html)
+
+3. [Encyclopaedia Britannica – Saint Joan of Arc](https://www.britannica.com/biography/Saint-Joan-of-Arc)
+
+### 🎯 Critérios de Seleção
+
+* Diversidade de perspectivas históricas e religiosas.
+* Presença de fontes de referência internacional.
+* Conteúdo especializado sobre a Guerra dos Cem Anos.
+* Materiais complementares em texto e vídeo para ampliar o contexto histórico.
+
+## 🧩 Engenharia de Prompts
+
+Durante a construção da base de conhecimento foram utilizados diferentes prompts para explorar os recursos do NotebookLM.
+
+### Prompt 1
+
+Quem foi Joana d'Arc e qual sua importância durante a Guerra dos Cem Anos?
+
+**Objetivo:** Obter uma visão geral sobre sua trajetória histórica.
+
+### Prompt 2
+
+Crie uma linha do tempo com os principais eventos da vida de Joana d'Arc.
+
+**Objetivo:** Organizar os acontecimentos cronologicamente.
+
+### Prompt 3
+
+Quais fatores políticos, religiosos e militares contribuíram para a ascensão de Joana d'Arc?
+
+**Objetivo:** Compreender o contexto histórico da época.
+
+### Prompt 4
+
+Gere um conjunto de flashcards para revisão dos principais acontecimentos relacionados a Joana d'Arc.
+
+**Objetivo:** Criar material de estudo para memorização.
+
+## ⚠️ Troubleshooting e Desafios
+
+Durante o desenvolvimento deste projeto alguns desafios foram encontrados:
+
+- Necessidade de validar informações provenientes de diferentes fontes.
+- Algumas respostas iniciais eram muito amplas e exigiram refinamento dos prompts.
+- Organização das fontes para evitar conteúdos redundantes.
+- Comparação entre diferentes interpretações históricas sobre Joana d'Arc.
+
+## 📖 Miniguia de Estudo
+
+### Resumo
+
+Joana d'Arc foi uma líder militar francesa que desempenhou papel fundamental durante a Guerra dos Cem Anos. Alegando receber orientações divinas, liderou tropas francesas em importantes batalhas e contribuiu para a coroação de Carlos VII. Posteriormente foi capturada, julgada e condenada à morte, tornando-se uma das figuras mais influentes da história da França.
+
+### Glossário
+
+| Conceito            | Definição                                                             |
+| ------------------- | --------------------------------------------------------------------- |
+| Guerra dos Cem Anos | Conflito entre França e Inglaterra ocorrido entre 1337 e 1453.        |
+| Cerco de Orléans    | Vitória militar decisiva associada à atuação de Joana d'Arc.          |
+| Carlos VII          | Rei da França apoiado por Joana d'Arc.                                |
+| Canonização         | Processo pelo qual uma pessoa é declarada santa pela Igreja Católica. |
+
+### Prompts Reutilizáveis
+
+* Resuma os principais eventos da vida de Joana d'Arc.
+* Crie uma linha do tempo detalhada sobre sua trajetória.
+* Explique o contexto político da França no século XV.
+* Compare interpretações religiosas e históricas sobre Joana d'Arc.
+* Gere flashcards para revisão do conteúdo estudado.
+
+
 
 ## 🛠️ Instrução de uso
 
@@ -82,14 +182,6 @@ Estruturação automática de slides para estudo ou exposição.
 
 O projeto pode ser continuamente aprimorado através da adição de novas fontes, novas perguntas e geração de novos materiais, transformando o notebook em uma base de conhecimento viva e evolutiva.
 
-## 🎯 Objetivos
-
-- Centralizar informações sobre Joana d'Arc
-- Organizar fontes confiáveis em um único ambiente
-- Gerar materiais de estudo automaticamente
-- Explorar recursos avançados do NotebookLM
-- Demonstrar um exemplo prático de "Second Brain"
-
 ## 🚀 Ferramentas Utilizadas
 
 - Google NotebookLM
@@ -122,7 +214,7 @@ O projeto pode ser continuamente aprimorado através da adição de novas fontes
 
 ## 💡 Aprendizados
 
-Este projeto demonstra como ferramentas de IA podem atuar como um "segundo cérebro", auxiliando na organização, compreensão e exploração de grandes quantidades de informação.
+Este projeto demonstrou como o NotebookLM pode ser utilizado como uma ferramenta de apoio ao aprendizado e à gestão do conhecimento. A combinação entre curadoria de fontes, engenharia de prompts e recursos de IA permitiu transformar informações dispersas em materiais estruturados de estudo, reforçando o potencial das ferramentas de Inteligência Artificial como um "segundo cérebro" para pesquisa e aprendizagem.
 
 ## 👨‍💻 Autor
 
